@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keshav Tanwar - Data Professional Portfolio</title>
+    <meta name="description" content="Keshav Tanwar - Senior Data Engineer & LLM Specialist with 2+ years experience in ETL pipelines, machine learning, and AI applications. Transforming data into intelligence.">
+    <meta name="keywords" content="data engineer, data scientist, machine learning, LLM, AI, portfolio, ETL, Apache Airflow, TensorFlow, LangChain, AWS, Python, SQL">
+    <meta name="author" content="Keshav Tanwar">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://keshavtanwar.dev/">
+    <meta property="og:title" content="Keshav Tanwar - Data Professional Portfolio">
+    <meta property="og:description" content="Senior Data Engineer & LLM Specialist transforming data into intelligence. 2+ years experience in ETL, ML, and AI applications.">
+    <meta property="og:image" content="https://keshavtanwar.dev/images/og-image.jpg">
+    <meta property="og:site_name" content="Keshav Tanwar Portfolio">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://keshavtanwar.dev/">
+    <meta property="twitter:title" content="Keshav Tanwar - Data Professional Portfolio">
+    <meta property="twitter:description" content="Senior Data Engineer & LLM Specialist transforming data into intelligence. 2+ years experience in ETL, ML, and AI applications.">
+    <meta property="twitter:image" content="https://keshavtanwar.dev/images/twitter-image.jpg">
+    
+    <!-- Additional SEO -->
+    <meta name="theme-color" content="#1A0B2E">
+    <meta name="msapplication-TileColor" content="#1A0B2E">
+    <meta name="msapplication-config" content="/browserconfig.xml">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://keshavtanwar.dev/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Keshav Tanwar",
+        "jobTitle": "Senior Data Engineer & LLM Specialist",
+        "description": "Data Engineer, Data Scientist, and LLM Specialist transforming data into intelligence",
+        "url": "https://keshavtanwar.dev",
+        "sameAs": [
+            "https://www.linkedin.com/in/keshav-tanwar/",
+            "https://github.com/keshavtanwar57"
+        ],
+        "knowsAbout": [
+            "Data Engineering",
+            "Machine Learning",
+            "LLM Applications",
+            "ETL Pipelines",
+            "Python",
+            "SQL",
+            "Apache Airflow",
+            "TensorFlow",
+            "AWS"
+        ],
+        "alumniOf": "University of Technology",
+        "hasCredential": {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Master of Science in Data Science"
+        }
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <div class="logo-circle">
+                    <span>KT</span>
+                </div>
+            </div>
+            <div class="loading-text">Loading Portfolio...</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">KT</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="geometric-pattern"></div>
+            <canvas id="particleCanvas" class="particle-canvas"></canvas>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-name">Keshav Tanwar</h1>
+                <div class="hero-roles">
+                    <span class="role-text" id="role-text">Data Engineer</span>
+                </div>
+                <p class="hero-tagline">Transforming Data into Intelligence</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="cta-button">View My Work</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/keshav-tanwar/" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/keshavtanwar57" target="_blank" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:keshavtanwar2018@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-content">
+
+                
+                <div class="about-image">
+                    <div class="image-placeholder" style="width: 300px; height: 300px; overflow: hidden; border-radius: 50%;">
+                        <img src="Profile.JPG" alt="Profile Picture" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease;">
+                    </div>
+                    <div class="image-decoration"></div>
+                </div>
+
+
+                <div class="about-text">
+                    <p class="about-intro">
+                        I'm a passionate data professional with over 2 years of experience transforming raw data into actionable insights. 
+                        My journey began with curiosity about patterns in data and has evolved into expertise in building robust data pipelines, 
+                        developing machine learning models, and creating intelligent systems powered by Large Language Models.
+                    </p>
+                    <div class="expertise-highlights">
+                        <h3>Core Expertise</h3>
+                        <ul>
+                            <li>ETL Pipeline Development & Optimization</li>
+                            <li>Machine Learning Model Development</li>
+                            <li>LLM Applications & RAG Systems</li>
+                            <li>Cloud Data Engineering</li>
+                        </ul>
+                    </div>
+                    <div class="tech-stack">
+                        <h3>Technology Stack</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">Apache Spark</span>
+                            <span class="tech-tag">AWS</span>
+                            <span class="tech-tag">Machine Learning</span>
+                            <span class="tech-tag">LangChain</span>
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">C/C++</span>
+                            <!-- <span class="tech-tag">Kubernetes</span> -->
+                        </div>
+                    </div>
+                    <div class="philosophy">
+                        <p><em>"Data is the foundation of intelligent decisions. My mission is to bridge the gap between raw information and strategic insights."</em></p>
+                    </div>
+                    <a href="Keshav Tanwar Resume.pdf" class="resume-button" download>Download Resume</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Expertise</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3>Data Engineering</h3>
+                        <div class="skill-items">
+                            <!-- <span class="skill-item">Apache Airflow</span>
+                            <span class="skill-item">dbt</span> -->
+                            <span class="skill-item">Apache Spark</span>
+                            <span class="skill-item">AWS</span>
+                            <span class="skill-item">SQL</span>
+                            <span class="skill-item">Python</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Data Science</h3>
+                        <div class="skill-items">
+                            <span class="skill-item">TensorFlow</span>
+                            <span class="skill-item">PyTorch</span>
+                            <span class="skill-item">Scikit-learn</span>
+                            <span class="skill-item">Statistical Analysis</span>
+                            <span class="skill-item">Tableau</span>
+                            <span class="skill-item">Power BI</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>LLM & AI</h3>
+                        <div class="skill-items">
+                            <span class="skill-item">OpenAI API</span>
+                            <span class="skill-item">LangChain</span>
+                            <span class="skill-item">Vector Databases</span>
+                            <span class="skill-item">Prompt Engineering</span>
+                            <span class="skill-item">RAG Systems</span>
+                            <span class="skill-item">Fine-tuning</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Tools & Technologies</h3>
+                        <div class="skill-items">
+                            <span class="skill-item">Docker</span>
+                            <span class="skill-item">Git</span>
+                            <span class="skill-item">Kubernetes</span>
+                            <span class="skill-item">REST APIs</span>
+                            <span class="skill-item">GraphQL</span>
+                            <span class="skill-item">CI/CD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="etl">ETL</button>
+                <button class="filter-btn" data-filter="ml">Data Science</button>
+                <button class="filter-btn" data-filter="llm">LLM</button>
+                <button class="filter-btn" data-filter="viz">Visualization</button>
+            </div>
+            <div class="projects-grid">
+
+
+                <div class="project-card" data-category="llm">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Wallai - a GEN AI wallpaper app</h3>
+                        <p>Developed an AI-powered wallpaper app that automatically generates and delivers fresh, unique wallpapers daily using a GenAI-based inhouse wallpaper engine.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <!-- <span class="tech-tag">TensorFlow</span> -->
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Dart</span>
+                            <span class="tech-tag">Fast API</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">LLM</span>
+                            <span class="tech-tag">Gen AI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/keshavtanwar57/Movie_Recommendation" class="project-link">View Demo</a>
+                            <a href="https://github.com/keshavtanwar57/Movie_Recommendation" class="project-link">View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="llm">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>MathCanva - a GEN AI math canvas</h3>
+                        <p>Created a GenAI-powered math canvas that interprets user-drawn equations and instantly provides accurate step-by-step solutions.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <!-- <span class="tech-tag">TensorFlow</span> -->
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Dart</span>
+                            <span class="tech-tag">Fast API</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">LLM</span>
+                            <span class="tech-tag">Gen AI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/keshavtanwar57/Movie_Recommendation" class="project-link">View Demo</a>
+                            <a href="https://github.com/keshavtanwar57/Movie_Recommendation" class="project-link">View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="project-card" data-category="ml">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-sitemap"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Covid Tracker</h3>
+                        <p>Developed a real-time COVID-19 tracking and diagnostic app that classifies chest X-rays into COVID, normal, or pneumonia cases with 97.61% accuracy using deep learning, optimized via quantization.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Dart</span>
+                            <span class="tech-tag">Fast API</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">Keras</span>
+                            
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/keshavtanwar57/Covid_Tracker" class="project-link">View Demo</a>
+                            <a href="https://github.com/keshavtanwar57/Covid_Tracker" class="project-link">View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="ml">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Movie Dunia - a movie recommendaUon system</h3>
+                        <p>Built a content-based movie recommendation system trained on 5,000+ films that uses cosine similarity to suggest movies and display details like plot, cast, release date, and ratings and deployed on heroku.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <!-- <span class="tech-tag">TensorFlow</span> -->
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">Heroku</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/keshavtanwar57/Movie_Recommendation" class="project-link">View Demo</a>
+                            <a href="https://github.com/keshavtanwar57/Movie_Recommendation" class="project-link">View Code</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="project-card" data-category="llm">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>LLM-Powered Document Analyzer</h3>
+                        <p>Created an intelligent document analysis system using LangChain and OpenAI API. Processes PDFs and provides contextual Q&A with 90% accuracy.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">LangChain</span>
+                            <span class="tech-tag">OpenAI</span>
+                            <span class="tech-tag">Vector DB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Demo</a>
+                            <a href="#" class="project-link">View Code</a>
+                        </div>
+                    </div>
+                </div> -->
+                <!-- <div class="project-card" data-category="etl">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Automated ETL System</h3>
+                        <p>Designed and implemented a fully automated ETL system using dbt and Apache Airflow. Handles data validation, transformation, and loading with error recovery.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">dbt</span>
+                            <span class="tech-tag">Apache Airflow</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Docker</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Demo</a>
+                            <a href="#" class="project-link">View Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="viz">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Interactive Data Visualization</h3>
+                        <p>Built an interactive dashboard for sales analytics using Tableau and Python. Features real-time updates and advanced filtering capabilities.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Tableau</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">REST API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Demo</a>
+                            <a href="#" class="project-link">View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="llm">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-search"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>RAG-Powered Search System</h3>
+                        <p>Developed a Retrieval-Augmented Generation system for enterprise knowledge base. Enables semantic search with contextual responses.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">LangChain</span>
+                            <span class="tech-tag">Pinecone</span>
+                            <span class="tech-tag">FastAPI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Demo</a>
+                            <a href="#" class="project-link">View Code</a>
+                        </div>
+                    </div>
+                </div> -->
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experience & Education</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2024 - Present</div>
+                        <h3>Associate Data Analyst</h3>
+                        <h4>Sunlife Global Solution</h4>
+                        <ul>
+                            <li>Designed and maintained data workflows pipelines to extract, transform, and load data, improving business metrics by 25%</li>
+                            <li>Ensured high availability, fault tolerance, and performance optimization of data pipelines</li>
+                            <li>Reduced report generaUon Ume by replacing manual data processing and formacng tasks with automated pipelines.</li>
+                            <li>Implemented scheduling, logging, and alert mechanisms to ensure timely and reliable report delivery.</li>
+                            <li>Mentored junior data engineers and established best practices for code quality</li>
+                        </ul>
+                        <div class="timeline-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">AWS</span>
+                            <span class="tech-tag">Apache Airflow</span>
+                            <span class="tech-tag">TensorFlow</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2020 - 2022</div>
+                        <h3>Data Scientist</h3>
+                        <h4>DataFlow Inc.</h4>
+                        <ul>
+                            <li>Developed machine learning models for customer segmentation and churn prediction</li>
+                            <li>Created automated ETL pipelines reducing data processing time by 40%</li>
+                            <li>Built interactive dashboards using Tableau and Power BI for stakeholder reporting</li>
+                            <li>Collaborated with product teams to implement data-driven decision making</li>
+                        </ul>
+                        <div class="timeline-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">Tableau</span>
+                        </div>
+                    </div>
+                </div> -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - 2024</div>
+                        <h3>Graduate Engineer Trainee</h3>
+                        <h4>Sunlife Global Solutions</h4>
+                        <ul>
+                            <li>Performed statistical analysis on large datasets using Python and R</li>
+                            <li>Created data visualizations and reports for business stakeholders</li>
+                            <li>Assisted in database design and optimization for improved query performance</li>
+                            <li>Participated in cross-functional projects to improve data quality and processes</li>
+                        </ul>
+                        <div class="timeline-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">R</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">Excel</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2019 - 2023</div>
+                        <h3>Bachelors of Technology in Computer Science</h3>
+                        <h4>Graphic Era University</h4>
+                        <p>Specialized in machine learning, statistical analysis, and big data technologies. Thesis on "Deep Learning Applications in Time Series Forecasting."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">
+                            <span class="button-text">Send Message</span>
+                            <div class="button-loading" style="display: none;">
+                                <i class="fas fa-spinner fa-spin"></i>
+                            </div>
+                        </button>
+                    </form>
+                    <div class="form-message" id="formMessage"></div>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p id="email-text">keshavtanwar2018@gmail.com</p>
+                            <button class="copy-button" onclick="copyToClipboard('keshavtanwar2018@gmail.com')">
+                                <i class="fas fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>Gurugaon, HR</p>
+                            <p>IST Timezone</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Availability</h3>
+                            <p>Open to opportunities</p>
+                            <span class="availability-badge">Available</span>
+                        </div>
+                    </div>
+                    <div class="social-links-large">
+                        <a href="https://www.linkedin.com/in/keshav-tanwar/" target="_blank" class="social-link-large">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/keshavtanwar57" target="_blank" class="social-link-large">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:keshavtanwar2018@gmail.com" class="social-link-large">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p>&copy; 2025 Keshav Tanwar. All rights reserved.</p>
+                </div>
+                <div class="footer-center">
+                    <div class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#skills">Skills</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#experience">Experience</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                </div>
+                <div class="footer-right">
+                    <button class="back-to-top" id="backToTop">
+                        <i class="fas fa-arrow-up"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
